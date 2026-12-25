@@ -1,6 +1,6 @@
 # Neon Swarm: Privacy Policy
 
-Last updated: 8 November 2026. Sycamore Hill Studios ("we") makes Neon Swarm: Idle Swipe Shooter ("the game"). This page says what data the game handles and why.
+Last updated: 25 December 2026. Sycamore Hill Studios ("we") makes Neon Swarm: Idle Swipe Shooter ("the game"). This page says what data the game handles and why.
 
 ## No accounts or servers of our own
 
@@ -29,6 +29,10 @@ Apart from your Play Games gamer name described above, we don't collect your nam
 ## Children
 
 The game is not directed at children under 13.
+
+## Age range
+
+Where the law requires it (for example in California, Texas and Brazil), the game asks Google Play for your age range when you open it: under 13, 13 to 15, 16 to 17, or 18 and over. It uses the answer only on your phone, to show no ads to players under 13 and no personalised ads to players under 18. An ad request then only says that the ad must not be personalised, not why. The phone keeps only that setting and the date. We never receive your age range, and we don't share it or use it for marketing or statistics. Players under 13 get the rewards of the optional videos without watching one.
 
 ## Contact
 
